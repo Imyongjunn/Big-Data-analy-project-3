@@ -25,7 +25,7 @@ pip install -r requirements.txt
 jupyter notebook ML_FeatureEngineering_Titanic.ipynb
 ```
 
-데이터셋은 `seaborn`의 내장 Titanic을 사용하므로 **별도 다운로드가 필요 없다.**
+데이터셋은 `seaborn`의 내장 Titanic을 사용하므로 **별도 다운로드 필요 X**
 (원본 Kaggle Titanic과 동일한 891행 구조)
 
 ## 🧭 노트북 구성
@@ -43,7 +43,7 @@ jupyter notebook ML_FeatureEngineering_Titanic.ipynb
 | **가산점 9** | RF intrinsic · Permutation · SHAP 3종 중요도 통합 시각화 |
 | **결론** | 과제 명세의 5개 핵심 질문에 모두 답변 |
 
-## ✅ 과제 명세 ↔ 노트북 대응표
+## 과제 명세 ↔ 노트북 대응표
 
 | 요구 항목 | 위치 |
 |---|---|
